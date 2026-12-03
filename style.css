@@ -1,0 +1,269 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #071b36;
+    padding: 1rem 5%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5rem 8%;
+    gap: 2rem;
+    animation: fadeIn 1.5s ease;
+}
+
+.hero-text {
+    max-width: 35rem;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    color: #071b36;
+}
+
+.hero-text h2 {
+    color: #0878d1;
+    margin: 0.5rem 0;
+    animation: colorChange 3s infinite alternate;
+}
+
+.hero-image img {
+    width: 15rem;
+    height: 15rem;
+    border-radius: 50%;
+    border: 0.3rem solid #0878d1;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #0878d1;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    margin-top: 1rem;
+    border: none;
+    border-radius: 0.4rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #071b36;
+    transform: scale(1.05);
+}
+
+/* Common Section */
+.section {
+    padding: 3rem 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #071b36;
+    margin-bottom: 1.5rem;
+}
+
+/* Skills Grid */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+}
+
+.skill-card {
+    background-color: #0878d1;
+    color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-0.5rem);
+    background-color: #071b36;
+}
+
+/* Projects Grid */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.project-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.7rem;
+    box-shadow: 0 0.2rem 0.7rem #00000020;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 0.5rem 1rem #00000030;
+}
+
+/* Contact Form */
+form {
+    max-width: 30rem;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 0.7rem;
+    background: white;
+    padding: 2rem;
+    border-radius: 0.7rem;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #aaa;
+    border-radius: 0.3rem;
+    font-size: 1rem;
+}
+
+textarea {
+    min-height: 7rem;
+    resize: vertical;
+}
+
+/* Footer */
+footer {
+    background-color: #071b36;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(2rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes colorChange {
+    from {
+        color: #0878d1;
+    }
+    to {
+        color: #00a6ff;
+    }
+}
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        padding-top: 1rem;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image img {
+        width: 12rem;
+        height: 12rem;
+    }
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuvraj Malik | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">My Portfolio</h2>
+
+            <button class="menu-btn" id="menu-btn">☰</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Hi, I am Yuvraj Malik</h1>
+            <h2>B.Tech CSE AI & ML Student</h2>
+            <p>
+                I am learning web development and programming.
+                I enjoy creating simple and useful websites.
+            </p>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="profile.jpg.jpeg"
+                 alt="Profile Image">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <h2>About Me</h2>
+        <p>
+            My name is Yuvraj Malik. I am a B.Tech Computer
+            Science and Engineering student specializing in
+            Artificial Intelligence and Machine Learning.
+            I am interested in coding, technology and web development.
+            My goal is to improve my skills and build useful projects.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">C Programming</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">AI & ML</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>My first personal portfolio website.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>A simple HTML and CSS web project.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>My beginner programming projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message"
+                      placeholder="Write your message"
+                      required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Yuvraj Malik. All Rights Reserved.</p>
+        <p>B.Tech CSE AI & ML Student</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
